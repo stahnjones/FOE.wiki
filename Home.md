@@ -1,0 +1,33 @@
+Welcome to StahnJ's FOE Tools wiki!
+
+Usage:
+powershell .\PowerLevelingUI.ps1
+
+
+![image](https://user-images.githubusercontent.com/129926630/232938283-ff797bb0-50b7-4e04-b779-801fc4636c8c.png)
+
+
+Enter player names in the Name column
+
+Enter Victim data:
+ - Name
+ - Which GB is being leveled
+ - GB Target Level
+ - Select rewards multiplier - default 1.9 based on standard 1.9 rules (The Arc lvl 80+)
+
+click Copy to Clipboard to copy current data to clipboard
+ - Investor order
+ - Owner name, GB, target level, and owner cost
+ - slot costs for investors
+
+
+
+example:
+1 Ky
+2 Mac
+3 Double
+4 Ir
+5 Eu
+Stahn (self: 1630)  87 → 88  P5(29)  P4(124)  P3(485)  P2(1463)  P1(2926) 
+
+
