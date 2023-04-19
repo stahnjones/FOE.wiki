@@ -39,11 +39,13 @@ Eu P4 (124)<BR/>
 Double P5 (29)<BR/>
 (self: 1730)<BR/>
 
-Stahn Arc  89 → 90
-Ir P1 (3012)
-Mac P2 (1511)
-Eu P3 (504)
-Double P4 (124)
-Gray P5 (29)
-(self: 1814)
+<BR/>-Cycle Slots-<BR/>
+
+Stahn Arc  89 → 90<BR/>
+Ir P1 (3012)<BR/>
+Mac P2 (1511)<BR/>
+Eu P3 (504)<BR/>
+Double P4 (124)<BR/>
+Gray P5 (29)<BR/>
+(self: 1814)<BR/>
 
