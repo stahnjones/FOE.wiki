@@ -26,12 +26,12 @@ Click Cycle slots to rotate investor positions, bottom up, top slot to the botto
 
 
 
-example:
-1 Ky
-2 Mac
-3 Double
-4 Ir
-5 Eu
+example:<BR/>
+1 Ky<BR/>
+2 Mac<BR/>
+3 Double<BR/>
+4 Ir<BR/>
+5 Eu<BR/>
 Stahn (self: 1630)  87 → 88  P5(29)  P4(124)  P3(485)  P2(1463)  P1(2926) 
 
 
