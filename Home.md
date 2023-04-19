@@ -20,24 +20,24 @@ click Copy to Clipboard to copy current data to clipboard
  - Investor order / investment amount
  - owner cost
 
-Stahn Arc  87 → 88
-Ky P1 (2926)
-Ag P2 (1463)
-Ir P3 (485)
-Mac P4 (124)
-Eu P5 (29)
-(self: 1630)
+Stahn Arc  87 → 88<BR/>
+Ky P1 (2926)<BR/>
+Ag P2 (1463)<BR/>
+Ir P3 (485)<BR/>
+Mac P4 (124)<BR/>
+Eu P5 (29)<BR/>
+(self: 1630)<BR/>
+<BR/>
+<BR/>
+Click Cycle slots to auto-up target level and rotate investor positions, bottom-up, top slot to the bottom.  Any slots with the check mark for Lock will remain in that slot.<BR/>
 
-
-Click Cycle slots to auto-up target level and rotate investor positions, bottom-up, top slot to the bottom.  Any slots with the check mark for Lock will remain in that slot.
-
-Stahn Arc  88 → 89
-Ag P1 (2964)
-Ir P2 (1482)
-Mac P3 (494)
-Eu P4 (124)
-Double P5 (29)
-(self: 1730)
+Stahn Arc  88 → 89<BR/>
+Ag P1 (2964)<BR/>
+Ir P2 (1482)<BR/>
+Mac P3 (494)<BR/>
+Eu P4 (124)<BR/>
+Double P5 (29)<BR/>
+(self: 1730)<BR/>
 
 Stahn Arc  89 → 90
 Ir P1 (3012)
