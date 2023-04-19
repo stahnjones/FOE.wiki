@@ -1,3 +1,5 @@
+Script location: https://github.com/stahnjones/FOE/blob/main/PowerLevelingUI.ps1
+
 Usage:
 powershell .\PowerLevelingUI.ps1
 
