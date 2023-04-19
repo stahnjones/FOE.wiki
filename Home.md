@@ -16,6 +16,10 @@ Enter Victim data:
  - Select rewards multiplier - default 1.9 based on standard 1.9 rules (The Arc lvl 80+)
 
 click Copy to Clipboard to copy current data to clipboard
+
+
+
+Click Cycle slots to rotate investor positions, bottom up, top slot to the bottom.  Any slots with the check mark for Lock will remain in that slot.
  - Investor order
  - Owner name, GB, target level, and owner cost
  - slot costs for investors
