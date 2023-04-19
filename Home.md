@@ -32,6 +32,6 @@ example:<BR/>
 3 Double<BR/>
 4 Ir<BR/>
 5 Eu<BR/>
-Stahn (self: 1630)  87 → 88  P5(29)  P4(124)  P3(485)  P2(1463)  P1(2926) 
+Stahn (self: 1630) The Arc 87 → 88  P5(29)  P4(124)  P3(485)  P2(1463)  P1(2926) 
 
 
