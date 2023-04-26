@@ -1,3 +1,6 @@
+Thanks to the awesome work gathering all the GB data by the folks at [foe.tools](https://foe.tools/gb-investment/) I have integrated all the GB investment data into the script to make the slot calculations easier and quicker.
+
+
 Script location: https://github.com/stahnjones/FOE/blob/main/PowerLevelingUI.ps1
 
 Usage:
