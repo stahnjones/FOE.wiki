@@ -9,6 +9,7 @@ powershell .\PowerLevelingUI.ps1
 <BR/>
 <BR/>
 screenshot of the script in use:<BR/>
+
 ![image](https://user-images.githubusercontent.com/129926630/232958181-a2fb2086-773b-41e0-bb4e-1d85f63bfdcd.png)
 
 
