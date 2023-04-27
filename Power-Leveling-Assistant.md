@@ -1,12 +1,14 @@
 Thanks to the awesome work gathering all the GB data by the folks at [foe.tools](https://foe.tools/gb-investment/) I have integrated all the GB investment data into the script to make the slot calculations easier and quicker.
 
 
-Script location: https://github.com/stahnjones/FOE/blob/main/PowerLevelingUI.ps1
-
+Download the script from: https://github.com/stahnjones/FOE/blob/main/PowerLevelingUI.ps1
+<BR/>
 Usage:
 powershell .\PowerLevelingUI.ps1
 
-
+<BR/>
+<BR/>
+screenshot of the script in use:<BR/>
 ![image](https://user-images.githubusercontent.com/129926630/232958181-a2fb2086-773b-41e0-bb4e-1d85f63bfdcd.png)
 
 
